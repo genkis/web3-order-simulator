@@ -1,0 +1,101 @@
+.order-demo{display:block;width:100%;margin:0 auto;min-width:0;max-width:35rem;font-family:Lato,Arial,sans-serif;line-height:1.45;text-align:left;letter-spacing:normal;color:#f5fbff;font-variant-numeric:tabular-nums;color-scheme:dark;--aqua:#4eead3;--dim:#b3cde0;--stroke:#2a485f;--blue:#8fd7ff;--line:#305069;--text:#ccdeeb;--focus:#4eead3;--ink:#fff}
+.order-demo *{box-sizing:border-box}
+.order-demo button,.order-demo input{font-family:inherit;font-size:1rem;margin:0}
+.order-demo button{font-weight:700;line-height:1.25;color:inherit;cursor:pointer;background:none;border:0}
+.order-demo :focus-visible{outline:2px solid #4eead3;outline-offset:3px}
+.order-demo .icon{height:1.05rem;width:1.05rem;display:block;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.order-demo .market{padding:1.55rem 1.8rem 1.65rem;position:relative;overflow:hidden;background:radial-gradient(ellipse 75% 65% at 92% -12%,#16537788,transparent),linear-gradient(142deg,#0d2b45,#071e32 68%,#082339);border-radius:1.25rem;border:1px solid #26526f;box-shadow:0 24px 60px -26px #01162777,0 6px 20px -10px #09294133}
+.trade-head,.pair,.trade-tabs,.trade-price,.trade-line,.trade-money,.trade-controls,.order-demo .demo-btn,.order-demo form{display:flex;align-items:center}
+.trade-head,.trade-price,.trade-line,.trade-money{justify-content:space-between;gap:.45rem}
+.pair{gap:.65rem;font-weight:900;font-size:1.25rem;color:#fff;letter-spacing:-.03em}
+.pair-mark{width:2.05rem;height:2.05rem}
+.sim{display:flex;align-items:center;font-size:.81rem;letter-spacing:.04em;gap:.42rem;color:#c5e1f3;font-weight:700}
+.sim:before{content:'';height:.49rem;width:.49rem;border-radius:100%;background:#61dcea;box-shadow:0 0 0 4px #61dcea1a}
+.trade-tabs{border-bottom:1px solid var(--stroke);gap:1.5rem;margin:.5rem 0 .85rem}
+.order-demo .trade-tabs button{font-size:.96rem;color:var(--dim);padding:.8rem 0;min-height:44px;border-bottom:2px solid transparent}
+.order-demo .trade-tabs button[aria-pressed=true]{border-color:var(--aqua);color:var(--aqua)}
+.order-demo .trade-tabs button:hover{color:white}
+.trade-price strong{font-weight:900;font-size:1.85rem;letter-spacing:-.04em}
+.trade-price span,.trade-money span,.order-demo .hint,.order-demo time{font-size:.9rem;color:var(--dim)}
+.clock{font-family:ui-monospace,Menlo,monospace;font-size:.82rem!important}
+.spark{display:block;width:100%;height:auto;margin:.2rem 0 .8rem}
+.trade-line{font-size:.96rem;font-weight:700}
+.trade-line b{color:var(--aqua);font-weight:700}
+.trade-track{background:#244661;height:.34rem;border-radius:.2rem;margin:.52rem 0 1rem}
+.trade-track div{background:var(--aqua);height:100%;border-radius:inherit}
+.trade-money>div{display:grid;gap:.12rem}
+.trade-money>div:last-child{text-align:right}
+.trade-money strong{font-size:1.16rem;font-weight:700;letter-spacing:-.02em}
+.trade-msg{margin:.94rem 0 .88rem;font-size:.92rem;color:#c2dbea;min-height:1.45em}
+.trade-controls,.order-demo form{gap:.55rem;flex-wrap:wrap}
+.order-demo .demo-btn{justify-content:center;gap:.5rem;min-height:44px;border-radius:.54rem;padding:.7rem 1.08rem;font-size:.97rem;border:1px solid #41627a}
+.order-demo .play{color:#052032;background:var(--aqua);border-color:var(--aqua)}
+.order-demo .stop{margin-left:auto;border-color:transparent;color:#c3d9e8;padding-inline:.35rem}
+.order-demo .demo-btn:not(:disabled):hover{background:#244561;color:white}
+.order-demo .play:not(:disabled):hover{background:#99faed;color:#052032}
+.order-demo button:disabled{opacity:.55;cursor:default}
+.order-demo .lab,.order-demo .journal{min-height:23.6rem;display:flex;flex-direction:column;justify-content:center;align-items:stretch;gap:1rem;padding-top:.45rem}
+.order-demo h3{margin:0;font-size:1.38rem;line-height:1.24;font-weight:900}
+.order-demo .journal{justify-content:flex-start}
+.order-demo .journal .next{align-self:flex-start;margin-top:auto}
+.order-demo .hint{line-height:1.5;margin-top:-.55rem}
+.order-demo input{padding:.75rem .85rem;min-height:44px;border:1px solid #466883;background:#0b2133;color:#fff;min-width:0;width:100%;border-radius:.5rem}
+.order-demo input::placeholder{color:#b4cde0}
+.order-demo form input{flex:1;min-width:3.2rem;width:0}
+.order-demo pre{margin:0;padding:1.15rem;background:#061827;border-left:3px solid #4eead3;color:#85ecdf;font-size:.9rem;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.68}
+.order-demo code{font-family:ui-monospace,Menlo,monospace}
+.lab .trade-msg{margin:0}
+.events{max-height:14rem;overflow:auto;overscroll-behavior:contain}
+.events details{border-bottom:1px solid #34516a}
+.events details>div{color:#c5dcea;font-size:.92rem;padding:0 .4rem .8rem;line-height:1.5}
+.events summary{display:flex;gap:.6rem;align-items:center;min-height:46px;font-size:1rem;padding:.68rem .35rem;cursor:pointer}
+.events summary:focus-visible{outline-offset:-2px}
+.events summary:after{content:"+";font-size:1.1rem;background:none;margin-left:auto;line-height:1}
+.events details[open] summary:after{content:"−";background:none}
+.events summary::-webkit-details-marker{display:none}
+@media(min-width:761px) and (max-width:1000px){
+  .order-demo .market{padding:1.25rem}
+  .order-demo .demo-btn{padding-inline:.72rem;font-size:.92rem}
+  .trade-tabs{gap:1.25rem}
+}
+@media(max-width:520px){
+  .order-demo .market{padding:1.15rem;border-radius:1rem}
+  .order-demo .trade-tabs{gap:1.1rem}
+  .order-demo .trade-tabs button{font-size:.9rem}
+  .order-demo .demo-btn{padding-inline:.78rem;font-size:.92rem;gap:.35rem}
+  .trade-head,.trade-line{font-size:.86rem}
+  .pair{font-size:1.1rem}
+  .trade-money span,.trade-price span{font-size:.81rem}
+  .trade-money strong{font-size:1.06rem}
+  .order-demo pre{font-size:.8rem;padding:.85rem}
+}
+@media(max-width:390px){
+  .order-demo .market{padding:1rem .86rem}
+  .order-demo .demo-btn{padding-inline:.62rem;font-size:.88rem}
+  .order-demo .demo-btn .icon{display:none}
+  .order-demo .trade-tabs{justify-content:space-between;gap:.3rem}
+  .sim{font-size:.76rem}
+  .trade-controls,.order-demo form{gap:.35rem}
+  .order-demo .stop{padding-inline:.1rem}
+  .trade-msg{font-size:.875rem}
+  .trade-price strong{font-size:1.63rem}
+}
+@media(prefers-reduced-motion:no-preference){.trade-track div{transition:width .25s ease}}
+.order-demo .pair,.order-demo .sim{white-space:nowrap;flex:none}
+.order-demo .sim:before{flex:none}
+.order-demo .trade-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:0}
+.order-demo .trade-tabs button{padding-inline:0;text-align:center}
+.order-demo .trade-controls{display:grid;grid-template-columns:1fr 1fr 1.16fr;gap:.65rem}
+.order-demo .trade-controls .demo-btn{margin:0;padding-inline:.35rem;white-space:nowrap;width:100%;height:46px}
+@media(max-width:400px){
+  .order-demo .trade-controls{gap:.4rem;grid-template-columns:1fr 1fr 1.14fr}
+  .order-demo .trade-controls .demo-btn{padding-inline:.15rem}
+}
+@media(max-width:350px){
+  .order-demo .trade-controls{grid-template-columns:1fr 1fr 1.2fr}
+  .order-demo .trade-tabs button{font-size:.84rem}
+  .order-demo .trade-controls .demo-btn{font-size:.82rem}
+  .trade-line{font-size:.8rem}
+  .trade-money span{font-size:.76rem}
+}
+.order-demo .trade-tabs button{min-width:0;width:100%;display:flex;align-items:center;justify-content:center;appearance:none}
